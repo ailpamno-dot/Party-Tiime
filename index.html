@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="mn">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Party Time — Үдэшлэг & Арга хэмжээ</title>
+  <link rel="stylesheet" href="tttt.css" />
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Үндсэн агуулга руу шилжих</a>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#top">Party Time</a>
+      <button id="menuToggle" class="menu-btn" aria-expanded="false" aria-controls="navList">Цэс</button>
+      <nav aria-label="Үндсэн цэс">
+        <ul id="navList" class="nav-list">
+          <li><a href="#top">Нүүр</a></li>
+          <li><a href="#services">Үйлчилгээ</a></li>
+          <li><a href="#packages">Багцууд</a></li>
+          <li><a href="#gallery">Зураг</a></li>
+          <li><a href="#contact">Холбоо барих</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero container">
+      <div class="hero-text">
+        <h1>Таны баярыг төгс зохион байгуулна</h1>
+        <p>Сэдэвт арга хэмжээ, асар майхан, кейтеринг болон бэлэн багцууд.</p>
+        <a class="btn" href="#contact">Захиалгат багц асуух</a>
+      </div>
+      <img
+        class="hero-img"
+        src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=900&q=80"
+        alt="Гэрэлтүүлэгтэй асар майхантай гадаах үдэшлэг"
+      />
+    </section>
+
+    <section id="services" class="container section">
+      <h2>Үйлчилгээ ба бүтээгдэхүүн</h2>
+      <div class="grid-3">
+        <article class="card">
+          <img class="card-img" src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=600&q=80" alt="Сэдэвчилсэн чимэглэлтэй баярын өрөө" />
+          <h3>Сэдэвт арга хэмжээ</h3>
+          <p>Тайз, зураг авалтын хэрэглэл, чимэглэл.</p>
+        </article>
+        <article class="card">
+          <img class="card-img" src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=600&q=80" alt="Асар майхан болон ширээ засалт" />
+          <h3>Асар майхантай үдэшлэг</h3>
+          <p>Гадна талбайн тохижилт, дуу гэрэлтүүлэг.</p>
+        </article>
+        <article class="card">
+          <img class="card-img" src="https://images.unsplash.com/photo-1555244162-803834f70033?auto=format&fit=crop&w=600&q=80" alt="Захиалгат кейтеринг хоол үйлчилгээ" />
+          <h3>Нэмэлт үйлчилгээ</h3>
+          <p>Хандив, кейтеринг, урилга, хэвлэмэл материал.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="packages" class="container section">
+      <h2>Багцууд</h2>
+      <div class="grid-3">
+        <article class="card">
+          <h3>Хүрэл багц</h3>
+          <p>Өрөө/ширээний чимэглэл, DJ, хүйтэн буфет.</p>
+        </article>
+        <article class="card">
+          <h3>Мөнгөн багц</h3>
+          <p>Хүрэл + урилга, үдэшлэгийн дараах цэвэрлэгээ, хамтлаг, зөөлөн ундаа.</p>
+        </article>
+        <article class="card">
+          <h3>Алтан багц</h3>
+          <p>Мөнгөн + ажилтнууд, байр/тээвэр, илбэчин, халуун/хүйтэн буфет.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="gallery" class="container section">
+      <h2>Арга хэмжээний зургийн цомог</h2>
+      <div class="grid-3">
+        <img class="gallery-img" src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=600&q=80" alt="Амьд хөгжмийн тоглолт, тайзны гэрэлтүүлэг" loading="lazy" />
+        <img class="gallery-img" src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=600&q=80" alt="Баярын ширээ засалт ба чимэглэл" loading="lazy" />
+        <img class="gallery-img" src="https://images.unsplash.com/photo-1505236858219-8359eb29e329?auto=format&fit=crop&w=600&q=80" alt="Үдэшлэгийн орчин ба бөмбөлөг чимэглэл" loading="lazy" />
+      </div>
+    </section>
+
+    <section id="contact" class="container section">
+      <h2>Холбоо барих & Захиалгат багц</h2>
+      <form id="inquiryForm" novalidate>
+        <label for="name">Нэр</label>
+        <input id="name" name="name" type="text" required />
+
+        <label for="email">Имэйл</label>
+        <input id="email" name="email" type="email" required />
+
+        <label for="packageType">Багцын төрөл</label>
+        <select id="packageType" name="packageType">
+          <option value="bronze">Хүрэл</option>
+          <option value="silver">Мөнгөн</option>
+          <option value="gold">Алтан</option>
+          <option value="custom">Захиалгат багц</option>
+        </select>
+
+        <label for="notes">Нэмэлт хүсэлт</label>
+        <textarea id="notes" name="notes" rows="4"></textarea>
+
+        <div class="form-actions">
+          <button type="submit" class="btn">Хүсэлт илгээх</button>
+          <a class="btn btn-outline" href="#top">Буцах</a>
+        </div>
+        <p id="formStatus" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <p>© Party Time. Хүртээмж ба дасан зохицох загварын үндсэн хувилбар.</p>
+  </footer>
+
+  <!-- Дээшээ буцах хөвөгч товч -->
+  <button id="backToTop" class="back-to-top" aria-label="Хуудасны дээд хэсэг рүү буцах" hidden>↑ Буцах</button>
+
+  <script src="tttt.js"></script>
+</body>
+</html>
